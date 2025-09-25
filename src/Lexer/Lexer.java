@@ -7,7 +7,7 @@ import java.util.regex.Pattern;
 
 public class Lexer {
     private LexerStates lexer_state = LexerStates.STOPED;
-    private StringBuilder holder = new StringBuilder();
+    private final StringBuilder holder = new StringBuilder();
 
     public Lexer() {
     }

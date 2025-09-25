@@ -3,8 +3,8 @@ package Lexer;
 import java.util.HashMap;
 
 public class Token {
-    private  TokenType type;
-    private String value;
+    public TokenType type;
+    public String value;
 
     Token(TokenType type, String value){
         this.type = type;
